@@ -12,6 +12,11 @@ On 26 November 2026, App Store Connect showed **Review Completed** and **Ready f
 | Release timing | Automatic release was selected before resubmission. The public listing is live. |
 | WordPress | On 26 November 2026, both Europe and USA public configuration endpoints returned `ios_store_actions_enabled: false` and an empty `ios_store_url`. |
 
+### Pre-submission screenshots and EU compliance
+
+- On 24 November 2026, Media Manager showed seven screenshots in the required iPhone slot and two in the required 13-inch iPad slot for English (U.K.).
+- The same day, App Compliance showed **Non-trader** and Business showed **1 Action Pending** for the EU Digital Services Act under **Keshan Infotech Private Limited**. The later release record does not confirm the outcome of that declaration. To check the current status for EU storefronts, open **Business > Keshan Infotech Private Limited > Complete Compliance Requirements** if the banner is still present, and check the app-level declaration under **General > App Compliance**.
+
 ### After release
 
 - [ ] Install from the public App Store on a physical iPhone. Test first launch, news and magazines, and switching between Europe and USA.
